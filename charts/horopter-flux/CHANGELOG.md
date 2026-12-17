@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0](https://github.com/horopter-dev/helm-charts/compare/horopter-flux-0.7.0...horopter-flux-0.8.0) (2026-12-15)
+
+
+### Features
+
+* **horopter:** default to horopter v0.14.4 ([#77](https://github.com/horopter-dev/helm-charts/issues/77)) ([8979477](https://github.com/horopter-dev/helm-charts/commit/89794779f68f59be233d0cf7740951c3fe9f3e7e))
+
 ## [0.7.0](https://github.com/horopter-dev/helm-charts/compare/horopter-flux-0.6.0...horopter-flux-0.7.0) (2026-11-12)
 
 
