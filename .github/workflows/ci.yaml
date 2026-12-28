@@ -46,13 +46,16 @@ jobs:
           sudo tar -xzf task.tgz -C /usr/local/bin task
           rm -f helm.tgz kc.tgz task.tgz
 
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+        with:
+          install_args: github:jdx/arbitre
       - uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
         env:
           # renovate: datasource=github-releases depName=j178/prek extractVersion=^v(?<version>.+)$
           PREK_VERSION: 0.6.1
-          # jactionlint's online rules (yo61/global decisions/2026-10-17-retire-zizmor.md);
+          # arbitre's online rules (yo61/global decisions/2026-10-17-retire-zizmor.md);
           # local hooks stay offline.
-          JACTIONLINT_ONLINE: 1
+          ARBITRE_ONLINE: 1
           GITHUB_TOKEN: ${{ github.token }}
         with:
           prek-version: ${{ env.PREK_VERSION }}

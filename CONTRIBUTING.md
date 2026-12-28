@@ -2,7 +2,7 @@
 
 ## Before you open a pull request
 
-`mise install` provides helm, kubeconform, kind and task, and `task setup` installs the
+`mise install` provides helm, kubeconform, kind, task and arbitre, and `task setup` installs the
 helm-unittest plugin. The hooks run under [prek][prek], which `mise.toml` does not pin, so
 install it separately. Install the hooks once, then run the checks:
 
