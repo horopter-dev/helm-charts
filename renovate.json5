@@ -10,7 +10,7 @@
   // `schedule` here.
   //
   // helm, kubeconform and task are pinned in ci.yaml with a SHA-256 each, which Renovate cannot
-  // update, so they move by hand, ci.yaml and mise.toml together.
+  // update, so they move by hand: edit ci.yaml and mise.toml together, then run `mise lock`.
   extends: ["config:recommended", "customManagers:githubActionsVersions"],
   enabledManagers: ["mise", "github-actions", "custom.regex"],
 
